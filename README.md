@@ -50,6 +50,9 @@ The following analyses were performed:
 - Interest Rate vs Loan Amount
 - Annual Income vs Loan Amount
 
+
+[View Complete Python Code](./Bank%20laon.default.ipynb)
+
 ## 🗄️ SQL Analysis
 
 SQL was used to perform business-oriented analysis and extract meaningful insights.
@@ -88,6 +91,11 @@ SQL was used to perform business-oriented analysis and extract meaningful insigh
 
 ## 📊 SQL Analysis Screenshots
 
+![BANK.1](./BANK.1.png)
+
+![BANK2](./BANK2.png)
+
+![BANK 3](./BANK%203.png)
 
 ## 💡 Key Learnings
 

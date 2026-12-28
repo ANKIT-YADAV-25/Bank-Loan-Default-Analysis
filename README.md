@@ -53,9 +53,7 @@ The following analyses were performed:
 
 ## Python Project Notebook
 
-## Python Project Notebook
-
-[View Bank Loan Default Analysis Notebook](./Bank%20laon.default.ipynb)
+[📓 View Bank Loan Default Analysis Notebook](./Bank%20laon.default%20.ipynb)
 
 ## 🗄️ SQL Analysis
 

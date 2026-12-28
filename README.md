@@ -51,7 +51,9 @@ The following analyses were performed:
 - Annual Income vs Loan Amount
 
 
-[View Complete Python Code](./Bank%20laon.default.ipynb)
+## Python Project Notebook
+
+[View Bank Loan Default Analysis Notebook](./Bank%20laon.default.ipynb)
 
 ## 🗄️ SQL Analysis
 
